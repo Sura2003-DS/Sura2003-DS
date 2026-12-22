@@ -21,6 +21,7 @@ I am a Data Science graduate (M.Sc., REVA University, CGPA 9.40/10) with hands-o
 
 ### 1. Brain Connectivity Analysis for Schizophrenia Classification (GNN)
 Built an end-to-end pipeline on resting-state fMRI data from 144 subjects (COBRE dataset). A GAT model reached **86.2% accuracy**, outperforming an XGBoost baseline (73.3%). Used GNNExplainer to find candidate biomarker brain regions.
+
 🔗 Repository: [add repo link]
 
 ### 2. AR Spine Calibration Simulation
@@ -35,14 +36,17 @@ A simulation framework to evaluate calibration accuracy in AR-assisted spine sur
 
 ### 3. Chest X-ray Pneumonia Classification (EfficientNetB0)
 Trained an EfficientNetB0 model on 5,800+ chest X-ray images, reaching **85% accuracy and AUC 0.96**. Evaluated with ROC curves and confusion matrices.
+
 🔗 Repository: https://github.com/Sura2003-DS/chest-xray-pneumonia-efficientnet
 
 ### 4. Bangalore House Price Prediction
 An end-to-end regression project: data cleaning, feature engineering and model comparison.
+
 🔗 Repository: https://github.com/Sura2003-DS/Bangalore_House_Price_Prediction
 
 ### 5. MyIPL Insights
 Exploratory data analysis on IPL datasets: team performance, player statistics and match outcomes.
+
 🔗 Repository: https://github.com/Sura2003-DS/MyIPL-insights
 
 ## 🎯 Areas of Interest
